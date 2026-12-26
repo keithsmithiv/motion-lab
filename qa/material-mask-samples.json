@@ -1,0 +1,782 @@
+[
+  {
+    "name": "breathe-exhale",
+    "channel": 0,
+    "xy": [
+      196,
+      148
+    ],
+    "source": [
+      166,
+      207,
+      191,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "breathe-exhale",
+    "channel": -1,
+    "xy": [
+      5,
+      0
+    ],
+    "source": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "breathe-inhale",
+    "channel": 0,
+    "xy": [
+      174,
+      134
+    ],
+    "source": [
+      161,
+      207,
+      189,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "breathe-inhale",
+    "channel": -1,
+    "xy": [
+      5,
+      0
+    ],
+    "source": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "breathe-rest",
+    "channel": 0,
+    "xy": [
+      210,
+      130
+    ],
+    "source": [
+      163,
+      207,
+      190,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "breathe-rest",
+    "channel": -1,
+    "xy": [
+      5,
+      0
+    ],
+    "source": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "breathe-squeeze",
+    "channel": 0,
+    "xy": [
+      236,
+      102
+    ],
+    "source": [
+      161,
+      212,
+      192,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "breathe-squeeze",
+    "channel": -1,
+    "xy": [
+      5,
+      0
+    ],
+    "source": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "liquid-hourglass",
+    "channel": 0,
+    "xy": [
+      200,
+      90
+    ],
+    "source": [
+      110,
+      140,
+      134,
+      78
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "liquid-hourglass",
+    "channel": 1,
+    "xy": [
+      348,
+      50
+    ],
+    "source": [
+      110,
+      140,
+      134,
+      252
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "liquid-hourglass",
+    "channel": 2,
+    "xy": [
+      172,
+      64
+    ],
+    "source": [
+      107,
+      139,
+      137,
+      255
+    ],
+    "mask": [
+      0,
+      165,
+      207,
+      255
+    ]
+  },
+  {
+    "name": "liquid-hourglass",
+    "channel": -1,
+    "xy": [
+      240,
+      235
+    ],
+    "source": [
+      255,
+      255,
+      253,
+      3
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "orbital-timer",
+    "channel": 0,
+    "xy": [
+      132,
+      210
+    ],
+    "source": [
+      166,
+      221,
+      205,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "orbital-timer",
+    "channel": 1,
+    "xy": [
+      116,
+      212
+    ],
+    "source": [
+      101,
+      142,
+      141,
+      255
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "orbital-timer",
+    "channel": 2,
+    "xy": [
+      314,
+      62
+    ],
+    "source": [
+      103,
+      143,
+      138,
+      255
+    ],
+    "mask": [
+      0,
+      0,
+      255,
+      255
+    ]
+  },
+  {
+    "name": "orbital-timer",
+    "channel": -1,
+    "xy": [
+      220,
+      65
+    ],
+    "source": [
+      71,
+      94,
+      93,
+      10
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-complete",
+    "channel": 1,
+    "xy": [
+      274,
+      154
+    ],
+    "source": [
+      110,
+      137,
+      137,
+      255
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-complete",
+    "channel": 2,
+    "xy": [
+      94,
+      116
+    ],
+    "source": [
+      114,
+      134,
+      136,
+      255
+    ],
+    "mask": [
+      0,
+      0,
+      255,
+      255
+    ]
+  },
+  {
+    "name": "tracker-complete",
+    "channel": -1,
+    "xy": [
+      130,
+      80
+    ],
+    "source": [
+      160,
+      174,
+      176,
+      11
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-plan",
+    "channel": 0,
+    "xy": [
+      96,
+      110
+    ],
+    "source": [
+      83,
+      160,
+      136,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-plan",
+    "channel": 1,
+    "xy": [
+      638,
+      118
+    ],
+    "source": [
+      93,
+      145,
+      145,
+      255
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-plan",
+    "channel": 2,
+    "xy": [
+      88,
+      128
+    ],
+    "source": [
+      109,
+      135,
+      140,
+      255
+    ],
+    "mask": [
+      0,
+      0,
+      255,
+      255
+    ]
+  },
+  {
+    "name": "tracker-plan",
+    "channel": -1,
+    "xy": [
+      130,
+      80
+    ],
+    "source": [
+      157,
+      169,
+      167,
+      11
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-design",
+    "channel": 0,
+    "xy": [
+      258,
+      116
+    ],
+    "source": [
+      97,
+      172,
+      145,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-design",
+    "channel": 1,
+    "xy": [
+      626,
+      154
+    ],
+    "source": [
+      104,
+      138,
+      142,
+      255
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-design",
+    "channel": 2,
+    "xy": [
+      92,
+      108
+    ],
+    "source": [
+      112,
+      134,
+      138,
+      255
+    ],
+    "mask": [
+      0,
+      0,
+      255,
+      255
+    ]
+  },
+  {
+    "name": "tracker-design",
+    "channel": -1,
+    "xy": [
+      130,
+      80
+    ],
+    "source": [
+      160,
+      174,
+      176,
+      11
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-build",
+    "channel": 0,
+    "xy": [
+      418,
+      114
+    ],
+    "source": [
+      113,
+      183,
+      157,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-build",
+    "channel": 1,
+    "xy": [
+      764,
+      154
+    ],
+    "source": [
+      99,
+      139,
+      146,
+      255
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-build",
+    "channel": 2,
+    "xy": [
+      88,
+      128
+    ],
+    "source": [
+      109,
+      135,
+      140,
+      255
+    ],
+    "mask": [
+      0,
+      0,
+      255,
+      255
+    ]
+  },
+  {
+    "name": "tracker-build",
+    "channel": -1,
+    "xy": [
+      130,
+      80
+    ],
+    "source": [
+      157,
+      173,
+      172,
+      11
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-verify",
+    "channel": 0,
+    "xy": [
+      582,
+      120
+    ],
+    "source": [
+      115,
+      194,
+      160,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-verify",
+    "channel": 1,
+    "xy": [
+      500,
+      118
+    ],
+    "source": [
+      103,
+      145,
+      136,
+      255
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-verify",
+    "channel": 2,
+    "xy": [
+      88,
+      128
+    ],
+    "source": [
+      109,
+      135,
+      140,
+      255
+    ],
+    "mask": [
+      0,
+      0,
+      255,
+      255
+    ]
+  },
+  {
+    "name": "tracker-verify",
+    "channel": -1,
+    "xy": [
+      130,
+      80
+    ],
+    "source": [
+      157,
+      173,
+      172,
+      11
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-launch",
+    "channel": 0,
+    "xy": [
+      762,
+      130
+    ],
+    "source": [
+      159,
+      213,
+      190,
+      255
+    ],
+    "mask": [
+      255,
+      0,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-launch",
+    "channel": 1,
+    "xy": [
+      340,
+      122
+    ],
+    "source": [
+      98,
+      147,
+      140,
+      255
+    ],
+    "mask": [
+      0,
+      255,
+      0,
+      255
+    ]
+  },
+  {
+    "name": "tracker-launch",
+    "channel": 2,
+    "xy": [
+      90,
+      130
+    ],
+    "source": [
+      109,
+      135,
+      140,
+      255
+    ],
+    "mask": [
+      0,
+      0,
+      255,
+      255
+    ]
+  },
+  {
+    "name": "tracker-launch",
+    "channel": -1,
+    "xy": [
+      130,
+      80
+    ],
+    "source": [
+      157,
+      173,
+      172,
+      11
+    ],
+    "mask": [
+      0,
+      0,
+      0,
+      255
+    ]
+  }
+]

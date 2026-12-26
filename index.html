@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover, curate and use original motion-design components. A free creative toolkit for your next website.">
+<title>Motion Lab — Make something move.</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body class="light" data-brand="mint" data-workspace-tab="explore">
+<a class="skip-link" href="#gallery-title">Skip to collection</a>
+<header class="masthead">
+  <a class="brand" href="#top" aria-label="Motion Lab home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>MOTION<span class="brand-accent">LAB.</span></span></a>
+  <nav aria-label="Main navigation"><a href="#gallery-title">Explore</a><a href="#build-title">My collection <span class="nav-count" id="nav-count">0</span></a><button class="nav-link action primary guide-entry" id="guide-open" type="button" aria-label="Start here, interactive walkthrough"><span class="guide-orbit" aria-hidden="true"><i></i></span><span class="guide-entry-copy"><strong>START HERE</strong><small>Walkthrough</small></span></button></nav>
+  <div class="mast-tools"><label class="brand-picker"><span class="brand-dot" aria-hidden="true"></span><span class="sr-only">Gallery color style</span><select id="brand-select"><option value="mint">Fresh Mint</option><option value="glacier">Electric Glacier</option></select></label><button class="theme-toggle" id="theme-toggle" aria-pressed="false" type="button">☾ Dark</button><span class="edition">VERSION 1.0<br>MOTION LAB</span></div>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-intro">
+      <p class="eyebrow"><span class="signal" aria-hidden="true"></span> THE OPEN MOTION COLLECTION</p>
+      <h1 id="title" class="blender-heading"><span class="sr-only">Interfaces in motion.</span><img class="heading-dark" src="./assets/v04-title-dark-poster.webp" alt="" width="1260" height="486"><img class="heading-light" src="./assets/v04-title-light-poster.webp" alt="" width="1260" height="486"><video id="hero-title-film" data-light="./assets/v04-title-light-intro.webm" data-dark="./assets/v04-title-dark-intro.webm" muted playsinline preload="none" aria-hidden="true"></video></h1>
+      <p class="intro">Make your next website unforgettable.<br>Explore original visual effects, make them yours, and bring them into your own project with your coding assistant.</p>
+      <div class="hero-actions"><button class="action primary large walkthrough-cta guide-entry" type="button" id="guide-open-hero" aria-label="Start here, walk me through it"><span class="guide-orbit" aria-hidden="true"><i></i></span><span class="guide-entry-copy"><small>START HERE · 5-STEP GUIDE</small><strong>Walk me through it</strong></span><span class="guide-entry-arrow" aria-hidden="true">↗</span></button><a class="action secondary large" href="#gallery-title">Discover effects <span aria-hidden="true">↘</span></a></div>
+      <p class="hero-meta"><span><span id="hero-count">—</span> original studies</span><i></i><span>No installation to explore</span><i></i><span>Local, reusable source</span></p>
+    </div>
+    <div class="hero-art">
+      <div class="art-grid" aria-hidden="true"></div>
+      <div class="hero-mark-film" aria-hidden="true"><img class="blender-mark" src="./assets/v04-mark-poster.webp" alt="" width="900" height="900"><video id="hero-mark-film" data-intro="./assets/v05-mark-intro.webm" muted playsinline preload="none" aria-hidden="true"></video><video id="hero-mark-loop" data-loop="./assets/v04-mark-loop.webm" muted playsinline loop preload="none" aria-hidden="true"></video></div>
+      <div class="art-label" aria-hidden="true">STUDY 001 <span>/</span> FORM IN MOTION</div>
+      <div class="hero-film-controls"><button class="mark-motion" id="hero-replay" type="button">↻ Replay entrance</button><button class="mark-motion" id="mark-motion" aria-pressed="false" type="button">Ⅱ Pause motion</button></div>
+    </div>
+  </section>
+  <section class="workbench" id="workspace" aria-labelledby="gallery-title">
+    <div class="workspace-heading">
+      <div><p class="eyebrow">THE CREATIVE WORKSPACE</p><h2 id="gallery-title" tabindex="-1">Explore and make it yours.</h2></div>
+      <p class="workspace-instructions"><span class="count" id="total-count">—</span> original studies <span aria-hidden="true">·</span> Choose <span aria-hidden="true">→</span> Try <span aria-hidden="true">→</span> Save</p>
+      <a id="use-collection-mobile" class="action secondary mobile-use-collection" href="#build-title" hidden>Use my collection <span id="mobile-saved-count"></span> →</a>
+      <button class="action primary workspace-guide guide-workspace" id="guide-open-workspace" type="button"><span class="guide-workspace-copy"><small>NEW? START HERE</small><strong>Interactive walkthrough</strong></span><span aria-hidden="true">↗</span></button>
+    </div>
+    <div class="workspace-tabs" id="workspace-tabs" role="tablist" aria-label="Workspace panels">
+      <button id="tab-explore" data-tab="explore" role="tab" aria-selected="true" aria-controls="panel-explore" tabindex="0" type="button">01 Explore</button>
+      <button id="tab-preview" data-tab="preview" role="tab" aria-selected="false" aria-controls="studio" tabindex="-1" type="button">02 Preview</button>
+      <button id="tab-customize" data-tab="customize" role="tab" aria-selected="false" aria-controls="panel-customize" tabindex="-1" type="button">03 Customize</button>
+    </div>
+    <div class="explorer">
+      <aside class="catalog" id="panel-explore" aria-label="Effect catalog" aria-labelledby="catalog-heading">
+        <div class="panel-tag"><span>01 / EXPLORE</span><span>COLLECTION</span></div>
+        <div class="catalog-head"><h3 id="catalog-heading">All effects</h3><span id="list-count" aria-live="polite">—</span></div>
+        <div class="categories" id="categories" role="group" aria-label="Choose an effect collection"></div>
+        <div class="search-wrap">
+          <label class="sr-only" for="search">Search effects in this collection</label>
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="Find an effect" autocomplete="off">
+        </div>
+        <div class="effect-list" id="effect-list"></div>
+        <button type="button" id="show-preview" class="action primary mobile-panel-action">Open preview →</button>
+      </aside>
+      <div class="studio" id="studio" aria-labelledby="effect-title">
+        <div class="panel-tag"><span>02 / PREVIEW</span><span class="preview-live"><i></i> LIVE</span></div>
+        <div class="preview-header"><div><p class="preview-kicker" id="effect-kicker">02 / CHOOSE</p><h3 id="effect-title">Loading collection…</h3><p id="effect-description" class="effect-description"></p></div><button id="restart" type="button" class="action neutral" disabled>↻ Replay</button></div>
+        <div class="canvas">
+          <div class="viewport" id="viewport"><div class="empty-preview" id="empty-preview">Loading…</div></div>
+          <div class="canvas-bottom"><span id="canvas-size">RESPONSIVE CANVAS</span><span>INTERACTIVE · NO NETWORK</span></div>
+        </div>
+        <p class="preview-note" id="preview-note">Interaction choices reset on replay or export; available settings are saved.</p><p id="dashboard-note" class="dashboard-note" hidden>Sample data only. Try the dashboard design and controls, then adapt them to your own data. Nothing is connected live.</p>
+        <button type="button" id="show-customize" class="action primary mobile-panel-action">Customize this effect →</button>
+      </div>
+      <aside class="customizer" id="panel-customize" aria-label="Customize the effect">
+        <div class="panel-tag"><span>03 / CUSTOMIZE</span><span>YOUR DESIGN</span></div>
+        <div class="customize-title"><div><h4>Make it yours.</h4><p id="settings-note" aria-live="polite">Available settings are saved with the effect.</p></div></div>
+        <div class="controls">
+          <div class="control style-control"><label id="palette-label" for="preset">Color palette</label><select id="preset"><optgroup label="Fresh Mint"><option value="mint-light">Fresh Mint · Light</option><option value="mint-dark">Fresh Mint · Dark</option></optgroup><optgroup label="Electric Glacier"><option value="glacier-light">Electric Glacier · Light</option><option value="glacier-dark">Electric Glacier · Dark</option></optgroup><optgroup label="Additional art directions"><option value="paper">Paper / vermilion</option><option value="coastal">Coastal / cobalt</option><option value="graphite">Graphite / apricot</option><option value="nocturne">Nocturne / lilac</option><option value="mono">Mono / amber</option></optgroup></select></div>
+          <div class="control accent-control"><label for="accent">Accent color</label><div class="color-field"><input id="accent" type="color" value="#23CB91"><output id="accent-value" for="accent">#23CB91</output></div></div>
+          <div class="palette-carry">
+            <button id="keep-palette" class="palette-toggle" type="button" role="switch" aria-checked="false" aria-describedby="palette-carry-status"><span>Keep my palette across effects</span><i aria-hidden="true"></i></button>
+            <div class="palette-carry-line"><span id="palette-carry-status" role="status" aria-live="polite">Off · each new preview starts fresh.</span><button id="restore-palettes" class="palette-restore" type="button">Restore original palettes</button></div>
+          </div>
+          <div class="control duration-control"><label for="duration">Motion speed <output id="duration-value" for="duration">700 ms</output></label><input id="duration" type="range" min="200" max="1400" step="50" value="700"></div>
+          <div class="control viewport-control"><span class="control-label">Preview size</span><div class="segmented" role="group" aria-label="Preview viewport"><button id="desktop" aria-pressed="true" type="button" title="Desktop">Wide</button><button id="mobile" aria-pressed="false" type="button" title="Mobile">Phone</button></div></div>
+        </div>
+        <div id="typography-fields" class="typography-fields" hidden>
+          <p class="type-control-title">Use your own words</p>
+          <div id="text-group-line1" class="type-field"><label for="text-line1">First line</label><input id="text-line1" type="text" maxlength="24" autocomplete="off" placeholder="Make the"></div>
+          <div id="text-group-line2" class="type-field"><label for="text-line2">Second line</label><input id="text-line2" type="text" maxlength="24" autocomplete="off" placeholder="ordinary"></div>
+          <div id="text-group-line3" class="type-field"><label for="text-line3">Third line</label><input id="text-line3" type="text" maxlength="24" autocomplete="off" placeholder="remarkable."></div>
+          <div id="text-group-word" class="type-field"><label for="text-word">Word or phrase</label><input id="text-word" type="text" maxlength="18" autocomplete="off" placeholder="FORM."></div>
+          <p class="glyph-note" id="glyph-note" hidden>Blender glyphs use supported Latin letters, digits and common punctuation. Other characters remain in the editable text fallback.</p>
+        </div>
+        <p id="contrast-note" class="contrast-note" role="status" hidden>Selected text or secondary text and surface colors have low contrast. Choose a clearer combination; components may use safe contrast text for important controls.</p>
+        <details class="advanced-disclosure" id="advanced-copy" hidden><summary>Edit wording</summary><div id="advanced-copy-fields" class="advanced-fields"></div></details>
+        <details class="advanced-disclosure" id="advanced-colors" hidden><summary>Advanced colors</summary><div id="advanced-color-fields" class="advanced-fields"></div></details>
+        <details class="advanced-disclosure" id="advanced-behavior" hidden><summary>Behavior settings</summary><div id="advanced-behavior-fields" class="advanced-fields"></div></details>
+        <button id="reset-effect" class="action neutral" type="button">Reset settings</button>
+        <div class="customizer-save"><button id="add-effect" class="action primary large" type="button" disabled>＋ Add to my collection</button><a id="to-build" class="action secondary" href="#build-title" hidden>Use my collection <span id="studio-count">0 effects</span> →</a></div>
+        <div class="studio-foot"><div class="source-actions"><button id="copy" type="button" class="action neutral" disabled>Copy HTML</button><button id="download" type="button" class="action neutral" disabled>Download ↓</button></div></div>
+        <p class="mobile-preview-cue" id="mobile-preview-cue">Return to Preview to see changes.</p><button type="button" id="back-preview" class="action secondary mobile-panel-action" aria-describedby="mobile-preview-cue">← Back to preview</button>
+      </aside>
+    </div>
+  </section>
+  <section class="guide" aria-labelledby="recipe-title">
+    <div class="recipe-title"><div><p class="eyebrow">CREATIVE DIRECTIONS</p><h2 id="recipe-title">Not sure where to begin?</h2></div><p>Start with a curated combination. New effects use their defaults, except the effect you are customizing if it is part of the recipe. Your saved settings are kept.</p></div>
+    <div class="guide-grid">
+      <article class="guide-card"><div class="recipe-art art-identity" aria-hidden="true"><i></i><i></i><i></i></div><b>01 / PORTFOLIO</b><h3>Cinematic identity</h3><p>Open with depth, flow through your story and end with a confident call to action.</p><button class="action secondary recipe" data-recipe="identity" type="button">Add this recipe +</button></article>
+      <article class="guide-card"><div class="recipe-art art-product" aria-hidden="true"><i></i><i></i><i></i></div><b>02 / PRODUCT</b><h3>Object as the story</h3><p>Reveal beautiful objects and materials, then bring attention to their unique details.</p><button class="action secondary recipe" data-recipe="product" type="button">Add this recipe +</button></article>
+      <article class="guide-card"><div class="recipe-art art-systems" aria-hidden="true"><i></i><i></i><i></i><i></i></div><b>03 / SOFTWARE</b><h3>Systems in motion</h3><p>Turn complex workflows and data into a clear, engaging and useful interface.</p><button class="action secondary recipe" data-recipe="systems" type="button">Add this recipe +</button></article>
+    </div>
+  </section>
+  <section class="build-section" aria-labelledby="build-title">
+    <div class="workbench-title"><div><p class="eyebrow">03 / BUILD</p><h2 id="build-title" tabindex="-1">Use my collection.</h2></div><p id="selection-count">0 effects chosen</p></div>
+    <div class="build-grid">
+      <div class="selection-panel"><div class="panel-head"><h3>Your saved effects</h3><button id="clear-effects" type="button" class="action neutral" disabled>Clear all</button></div>
+        <div id="selected-list"></div><a id="explore-more-effects" class="action secondary" href="#gallery-title">＋ Explore more effects</a>
+        <p class="fine-print">Your collection and brief stay in this open page. Download your AI instructions to keep a copy.</p>
+      </div>
+      <div class="build-panel"><h3>From saved effects to your project.</h3><p>Three simple steps. Motion Lab prepares instructions; your own coding assistant does the building.</p>
+        <h4 class="build-step"><span>01</span> Choose how to use your effects</h4>
+        <label for="project-mode">What would you like to do?</label><select id="project-mode"><option value="existing">Add to an existing project</option><option value="new">Build a new project</option></select>
+        <p id="mode-hint" class="mode-hint">A short, focused request to add your selected effects to a project you already have.</p>
+        <div id="new-project-type" hidden>
+        <label for="project-type">What are you creating?</label><select id="project-type"><option value="An original website or app">Website or app</option><option value="A personal or professional portfolio">Portfolio</option><option value="A product or service website">Product or service</option><option value="An interactive dashboard">Dashboard</option><option value="A landing page">Landing page</option></select></div>
+        <label for="project-brief"><span id="project-brief-label">Where should the effects go?</span> <span>(optional)</span></label><textarea id="project-brief" rows="3" maxlength="1200" placeholder="Example: Add this to the contact section of my portfolio."></textarea>
+        <div id="new-project-target" hidden><label for="target">Where will it work?</label><select id="target"><option value="Responsive desktop and mobile browsers">Desktop and mobile</option><option value="Desktop-first, with responsive mobile fallback">Desktop-first</option><option value="Mobile-first, with a responsive desktop layout">Mobile-first</option></select></div>
+        <h4 class="build-step"><span>02</span> Copy your generated instructions</h4>
+        <p id="brief-ready" class="brief-ready">Save an effect to generate your instructions automatically.</p>
+        <div class="prompt-preview"><label for="prompt-text">Your AI instructions (updated as you make changes)</label><textarea id="prompt-text" readonly rows="5" placeholder="Your saved effects and project instructions will appear here."></textarea></div>
+        <div class="build-actions"><button id="prompt" type="button" class="action primary large" disabled>Copy my AI instructions ↗</button><button id="download-prompt" type="button" class="action secondary" disabled>Download instructions ↓</button></div>
+        <p id="copy-result" class="copy-result" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+        <h4 class="build-step"><span>03</span> Paste into your coding assistant</h4>
+        <div class="build-how"><strong>Open your own project in Codex or Claude Code.</strong><p>Download and unzip the complete Motion Lab ZIP, then give the assistant access to that folder alongside your project. Paste the copied instructions and ask it to build a local preview. The instructions identify actual effect files; they do not contain those files or give access on their own.</p></div>
+        <p class="fine-print">Motion Lab is a source library, not a website builder. Your AI adapts the code in your own project; nothing is published here.</p>
+      </div>
+    </div>
+  </section>
+  <dialog id="guide-dialog" aria-labelledby="guide-title" aria-describedby="guide-description">
+    <div class="walkthrough-head"><span class="eyebrow">THE MOTION LAB GUIDE</span><button id="guide-close" type="button" class="action neutral" aria-label="Close walkthrough">×</button></div>
+    <div class="walkthrough-progress"><span id="guide-progress">STEP 1 OF 5</span><div class="walkthrough-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div id="guide-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div><h2 id="guide-title">Start here.</h2><p id="guide-description"></p>
+    <div class="walkthrough-practice" id="guide-practice">
+      <section id="guide-panel-0" class="walkthrough-panel">
+        <div class="guide-file-flow"><span><b>01</b> Download ZIP</span><span><b>02</b> Extract folder</span><span><b>03</b> Open preview.html</span></div>
+        <p>On GitHub, choose <strong>Code → Download ZIP</strong>. Unzip the whole folder. Keep it together: your AI will need the original component files later. This preview opens in a browser with no installation.</p>
+      </section>
+      <section id="guide-panel-1" class="walkthrough-panel" hidden>
+        <div class="guide-practice-demo" id="guide-demo"><span class="guide-sample-label">PRACTICE / TACTILE TOGGLE</span><div class="guide-switch-row"><span>OFF</span><button id="guide-toggle" role="switch" aria-checked="false" aria-label="Practice focus switch" type="button"><span aria-hidden="true"></span></button><span>ON</span></div><p id="guide-toggle-status" role="status">Try the switch. This is a local practice effect.</p></div>
+        <p>In the real workspace, choose a category and click any effect. Try it in the live preview before deciding to save it.</p>
+      </section>
+      <section id="guide-panel-2" class="walkthrough-panel" hidden>
+        <div class="guide-controls">
+          <label for="guide-accent">Accent color <input id="guide-accent" type="color" value="#23cb91"></label>
+          <label for="guide-duration">Motion speed <output id="guide-duration-value" for="guide-duration">700 ms</output><input id="guide-duration" type="range" min="200" max="1400" step="50" value="700"></label>
+        </div>
+        <button class="action secondary" id="guide-replay-toggle" type="button">Try the new settings ↗</button>
+        <p>These practice values will follow your sample into the instructions. In the real workspace, only the settings an effect supports are enabled.</p>
+      </section>
+      <section id="guide-panel-3" class="walkthrough-panel" hidden>
+        <div class="guide-save-card"><div><span class="guide-sample-label">SAMPLE EFFECT</span><strong>Tactile toggle</strong><small id="guide-save-summary"></small></div><button id="guide-save" class="action primary" type="button" aria-pressed="false">Save sample +</button></div>
+        <p id="guide-save-status" role="status">Save the effect to your practice collection.</p><p>In Motion Lab, repeat this for as many effects as you like. My collection keeps your chosen effects and settings together.</p>
+      </section>
+      <section id="guide-panel-4" class="walkthrough-panel" hidden>
+        <label for="guide-project">Where should your sample effect go?</label><textarea id="guide-project" rows="2" maxlength="350">Add a focus-mode switch to my portfolio header.</textarea><p>This practice uses the short Add to an existing project mode. Choose Build a new project in your real collection if you want a full design brief.</p>
+        <button id="guide-generate" type="button" class="action secondary">Generate practice AI instructions ↗</button>
+        <label for="guide-prompt" class="sr-only">Generated practice AI instructions</label><textarea readonly id="guide-prompt" rows="4" hidden></textarea>
+        <button id="guide-copy" type="button" class="action secondary" disabled>Copy practice instructions</button><p id="guide-copy-status" role="status"></p>
+        <p><strong>Then open your own project in Codex or Claude Code.</strong> Give it access to the entire extracted Motion Lab folder and paste these instructions. Ask it to build and show a local preview. Motion Lab itself never sends to an AI or publishes.</p>
+      </section>
+    </div>
+    <p class="guide-practice-note">Practice only. Your real collection is unchanged.</p>
+    <div class="walkthrough-actions"><button id="guide-skip" class="action text-action" type="button">Skip</button><button id="guide-back" class="action neutral" type="button" disabled>← Back</button><button id="guide-next" class="action primary" type="button">Next →</button></div>
+  </dialog>
+  <div class="feedback" id="feedback" data-visible="false"><span id="feedback-message" role="status" aria-live="polite" aria-atomic="true"></span><div class="feedback-actions"><a id="feedback-view" href="#build-title" hidden>Use my collection →</a><button id="feedback-dismiss" type="button" aria-label="Dismiss notification" hidden>×</button></div></div>
+</main>
+<footer class="footer"><div><a class="brand" href="#top">MOTION<span class="brand-accent">LAB.</span></a><p>Original effects. Your identity.</p></div><a href="https://keithsmithiv.com" rel="noopener noreferrer" target="_blank">KEITH SMITH IV ↗</a><span>© 2026 MOTION LAB · V1.0.0</span></footer>
+<script type="module" src="./gallery.mjs"></script>
+</body>
+</html>

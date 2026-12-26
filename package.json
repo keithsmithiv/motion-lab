@@ -1,0 +1,16 @@
+{
+  "name": "motion-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Original visual effects and AI design skills",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build:widget-media": "node scripts/build-widget-media.mjs",
+    "build:widget-masks": "node scripts/build-widget-masks.mjs",
+    "build:calendar-media": "node scripts/build-calendar-media.mjs",
+    "build:preview": "node scripts/build-preview.mjs",
+    "test": "node scripts/validate.mjs && node scripts/simulated-gallery-test.mjs && node scripts/widgets-simulated-test.mjs && node scripts/timers-focus-simulated-test.mjs && node scripts/interaction-customization-test.mjs && node scripts/dashboard-customization-test.mjs && node scripts/cinematic-customization-test.mjs && node scripts/experiences-customization-test.mjs && node scripts/widget-material-test.mjs && node scripts/blender-typography-simulated.mjs && node scripts/calendar-simulated-test.mjs"
+  },
+  "license": "MIT"
+}

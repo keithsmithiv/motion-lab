@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "source": "Actual Blender 5.3.1 RGB emission material/object visibility passes rendered from exact original source camera and mesh state. Lossless WebP, no dithering. Black=no role. Antialiased edge mixes should normalize weight sums; preserve original image alpha, lightness, shadow/reflections. No override returns exact original pixel data. Breathe shadow catcher omitted in masks; only gel is colorable. No whole-image hue rotation.",
+  "records": [
+    {
+      "artwork": "breathe-exhale.webp",
+      "artworkSHA256": "0af9de8c8a81fa223b09f49be489788da984651d8785aa6560d1fa089e03e1cd",
+      "mask": "breathe-exhale-roles.webp",
+      "maskSHA256": "0222f6c5a5cc3682b8388c8c151f48c6ba1cf9462eeff2eb10b868b968847be2",
+      "bytes": 1906,
+      "dimensions": [
+        560,
+        560
+      ],
+      "RGBchannels": [
+        "soft translucent gel elastomer",
+        null,
+        null
+      ]
+    },
+    {
+      "artwork": "breathe-inhale.webp",
+      "artworkSHA256": "33422116eab45c47419c0cdf567ce0f1ebd567798581f21b1c3ca39076906c51",
+      "mask": "breathe-inhale-roles.webp",
+      "maskSHA256": "8816044e5e5ba1671eeaf15ab8418c9ff5ae56a963076a6c30e64dbdfaf4027a",
+      "bytes": 2166,
+      "dimensions": [
+        560,
+        560
+      ],
+      "RGBchannels": [
+        "soft translucent gel elastomer",
+        null,
+        null
+      ]
+    },
+    {
+      "artwork": "breathe-rest.webp",
+      "artworkSHA256": "c7e86dda931031ef3c9cb29ca6cad50d4142b12cae46678ef0a79facd140f80f",
+      "mask": "breathe-rest-roles.webp",
+      "maskSHA256": "98fb3e6ae800475c99e26347c1333ecb1531b82eb52e1d66eb915eae731717cd",
+      "bytes": 2006,
+      "dimensions": [
+        560,
+        560
+      ],
+      "RGBchannels": [
+        "soft translucent gel elastomer",
+        null,
+        null
+      ]
+    },
+    {
+      "artwork": "breathe-squeeze.webp",
+      "artworkSHA256": "ab8688684e1dca7602f639b647f26316f92ccb47978275ef0cb66b0977c2e627",
+      "mask": "breathe-squeeze-roles.webp",
+      "maskSHA256": "68097a5827da7d73cfa8b8e923c1ddb0808d2a729e21949235584d6a1c931c7a",
+      "bytes": 2026,
+      "dimensions": [
+        560,
+        560
+      ],
+      "RGBchannels": [
+        "soft translucent gel elastomer",
+        null,
+        null
+      ]
+    },
+    {
+      "artwork": "hourglass-curved-overlay.webp",
+      "artworkSHA256": "4f5f9aa62182aae55e55acd33ca7ca72e11b5e7d89660fb35bb4d8f7e0f2b89f",
+      "mask": "hourglass-curved-overlay-roles.webp",
+      "maskSHA256": "3a017d8f062332d5c4ad04c0e493d9d2e452eb8bc4b9df58ca9cb192c2426239",
+      "bytes": 3964,
+      "dimensions": [
+        560,
+        560
+      ],
+      "RGBchannels": [
+        "optical crystal wall",
+        "forest ceramic crown and mint filament",
+        "polished titanium cuff and edge"
+      ]
+    },
+    {
+      "artwork": "orbital-neutral.webp",
+      "artworkSHA256": "757dd2bf3ff6834014aa3878f9875f80109ec1b70b009296a9451d8b5b8b2855",
+      "mask": "orbital-neutral-roles.webp",
+      "maskSHA256": "51dd2fcfe51eeeb1bf8f03c367de863cee36a2a7e392efff29ff0575d282a88b",
+      "bytes": 12228,
+      "dimensions": [
+        560,
+        560
+      ],
+      "RGBchannels": [
+        "sea-glass fine mint reflection",
+        "graphite substrate and dark dial/marks",
+        "machined polished titanium rim, collar and bevel"
+      ]
+    },
+    {
+      "artwork": "tracker-neutral.webp",
+      "artworkSHA256": "ea797602abcc13933985e84d509e8a17562bf726d861e57704f71fea247e2430",
+      "mask": "tracker-neutral-roles.webp",
+      "maskSHA256": "3533f6785e6ae91e9a864dd140d0e04b887222c209c0747e4cac82c001829400",
+      "bytes": 8716,
+      "dimensions": [
+        900,
+        240
+      ],
+      "RGBchannels": [
+        "active core (none in neutral)",
+        "graphite pedestal, tick and inactive core",
+        "polished titanium and satin silver"
+      ]
+    },
+    {
+      "artwork": "tracker-step-1.webp",
+      "artworkSHA256": "f5cf926d7f4307180c89ef7dbe6b95dac71dc8043571ad814e470df1612bd881",
+      "mask": "tracker-step-1-roles.webp",
+      "maskSHA256": "e9d16998b107034286ca65ecc5f5950b2cbf62d0c37adfa4ece7570b3e0f0718",
+      "bytes": 9006,
+      "dimensions": [
+        900,
+        240
+      ],
+      "RGBchannels": [
+        "active core (none in neutral)",
+        "graphite pedestal, tick and inactive core",
+        "polished titanium and satin silver"
+      ]
+    },
+    {
+      "artwork": "tracker-step-2.webp",
+      "artworkSHA256": "75de3d5c1a704fb235db5281f49261ee512513b6a89e28548b1604f3847362d9",
+      "mask": "tracker-step-2-roles.webp",
+      "maskSHA256": "bb7ad4c418fb20d6248643648223f292e6ca54d13a51fa92dcad9f038b15cf1b",
+      "bytes": 9004,
+      "dimensions": [
+        900,
+        240
+      ],
+      "RGBchannels": [
+        "active core (none in neutral)",
+        "graphite pedestal, tick and inactive core",
+        "polished titanium and satin silver"
+      ]
+    },
+    {
+      "artwork": "tracker-step-3.webp",
+      "artworkSHA256": "715c3310541acb677e5a8367b904c0b6a4bb15599587b634e1c3f65379778aa8",
+      "mask": "tracker-step-3-roles.webp",
+      "maskSHA256": "e67cc0c10acd05f75879df3aa2e2e80bec93b748f819013e34e7dacb3eadd325",
+      "bytes": 8982,
+      "dimensions": [
+        900,
+        240
+      ],
+      "RGBchannels": [
+        "active core (none in neutral)",
+        "graphite pedestal, tick and inactive core",
+        "polished titanium and satin silver"
+      ]
+    },
+    {
+      "artwork": "tracker-step-4.webp",
+      "artworkSHA256": "875d95c1a02186af8fbda3de22eb44f62325f6ce8bfb5c918bf6a090913988d5",
+      "mask": "tracker-step-4-roles.webp",
+      "maskSHA256": "f564ef5cd147311f42c96891877a5e52ab5a7f15eaf1805dc4819e85ccb849fd",
+      "bytes": 8984,
+      "dimensions": [
+        900,
+        240
+      ],
+      "RGBchannels": [
+        "active core (none in neutral)",
+        "graphite pedestal, tick and inactive core",
+        "polished titanium and satin silver"
+      ]
+    },
+    {
+      "artwork": "tracker-step-5.webp",
+      "artworkSHA256": "a6c90f91c996f3a20cdee1fad2a49bcd570a2d2f6f6587c654d75b49f97e455e",
+      "mask": "tracker-step-5-roles.webp",
+      "maskSHA256": "60ab5c204296270834020667c448955b36d4cf14d34e51ddfc19afb0b02316f7",
+      "bytes": 8974,
+      "dimensions": [
+        900,
+        240
+      ],
+      "RGBchannels": [
+        "active core (none in neutral)",
+        "graphite pedestal, tick and inactive core",
+        "polished titanium and satin silver"
+      ]
+    }
+  ],
+  "totalBytes": 77962
+}
